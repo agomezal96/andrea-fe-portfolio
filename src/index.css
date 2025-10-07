@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import '@fontsource-variable/plus-jakarta-sans';
+
+body {
+  font-family: 'Plus Jakarta Sans Variable', sans-serif;
+}
+
+:root {
+  --brand-100: #FEE5D9;
+  --brand-200: #FDCBB3;
+  --brand-300: #FDB28C;
+  --brand-400: #FC9866;
+  --brand-500: #FB7E40;
+  --brand-600: #C96533;
+  --brand-700: #974C26;
+  --brand-800: #64321A;
+  --brand-900: #32190D;
+
+  --custom-gray-100:#F1EEEC;
+  --custom-gray-200:#E2DDD8;
+  --custom-gray-300:#D4CCC5;
+  --custom-gray-400:#C5BBB1;
+  --custom-gray-500:#B7AA9E;
+  --custom-gray-600:#92887E;
+  --custom-gray-700:#6E665F;
+  --custom-gray-800:#49443F;
+  --custom-gray-900:#252220;
+}
+
+@theme {
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+
+  --color-custom-gray-100: var(--custom-gray-100);
+  --color-custom-gray-200: var(--custom-gray-200);
+  --color-custom-gray-300: var(--custom-gray-300);
+  --color-custom-gray-400: var(--custom-gray-400);
+  --color-custom-gray-500: var(--custom-gray-500);
+  --color-custom-gray-600: var(--custom-gray-600);
+  --color-custom-gray-700: var(--custom-gray-700);
+  --color-custom-gray-800: var(--custom-gray-800);
+  --color-custom-gray-900: var(--custom-gray-900);
+
+  --font-jakarta: 'Plus Jakarta Sans Variable', sans-serif;
+}
